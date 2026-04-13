@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic
+pydantic-settings
+celery
+redis
+beautifulsoup4
+sentence-transformers
+scikit-learn
+twilio
+openai
+feedparser
+python-multipart
+eventlet

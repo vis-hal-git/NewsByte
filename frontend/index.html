@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent News Aggregator</title>
+    <!-- Modern Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    
+    <div class="container">
+        <header>
+            <h1>News<span>AI</span></h1>
+            <p>Your personalized daily intelligence digest</p>
+        </header>
+        
+        <main>
+            <section class="user-controls">
+                <h2>Your Profile & Interests</h2>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="phone-input" style="display:block; margin-bottom:0.5rem; font-size:0.9rem; color:var(--text-secondary);">WhatsApp Number (e.g. +14155238886):</label>
+                    <input type="text" id="phone-input" placeholder="+1234567890" style="width:100%; padding:0.8rem; border-radius:0.5rem; border:1px solid var(--glass-border); background:rgba(255,255,255,0.05); color:white; outline:none;" />
+                </div>
+                
+                <div class="topics-container" id="topics-container">
+                    <!-- Checkboxes will be injected here via JS -->
+                </div>
+                <button id="save-topics-btn" class="btn-primary">Update Interests</button>
+                <div id="status-msg" class="status-msg"></div>
+            </section>
+            
+            <section class="feed-section">
+                <div class="feed-header">
+                    <h2>Curated For You</h2>
+                    <button id="refresh-btn" class="btn-icon" aria-label="Refresh">↻</button>
+                </div>
+                <div id="articles-container" class="articles-container">
+                    <div class="loader" id="loader"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
